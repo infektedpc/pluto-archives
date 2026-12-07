@@ -1,0 +1,794 @@
+[
+ {
+  "file": "fb-inline-00.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 275
+ },
+ {
+  "file": "fb-data-00.js",
+  "kind": "data:application/x-javascript",
+  "src": "data:application/x-javascript",
+  "bytes": 400
+ },
+ {
+  "file": "fb-data-01.js",
+  "kind": "data:application/x-javascript",
+  "src": "data:application/x-javascript",
+  "bytes": 251
+ },
+ {
+  "file": "fb-data-02.js",
+  "kind": "data:application/x-javascript",
+  "src": "data:application/x-javascript",
+  "bytes": 423
+ },
+ {
+  "file": "fb-inline-01.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 148
+ },
+ {
+  "file": "fb-data-03.js",
+  "kind": "data:application/x-javascript",
+  "src": "data:application/x-javascript",
+  "bytes": 1067
+ },
+ {
+  "file": "fb-data-04.js",
+  "kind": "data:application/x-javascript",
+  "src": "data:application/x-javascript",
+  "bytes": 181
+ },
+ {
+  "file": "fb-data-05.js",
+  "kind": "data:application/x-javascript",
+  "src": "data:application/x-javascript",
+  "bytes": 1459
+ },
+ {
+  "file": "fb-inline-02.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 82
+ },
+ {
+  "file": "fb-data-06.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-03.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 13677
+ },
+ {
+  "file": "fb-data-07.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-04.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 467
+ },
+ {
+  "file": "fb-data-08.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-05.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 53
+ },
+ {
+  "file": "fb-data-09.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-06.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 49
+ },
+ {
+  "file": "fb-data-10.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-07.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 60
+ },
+ {
+  "file": "fb-data-11.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-08.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 245
+ },
+ {
+  "file": "fb-data-12.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-09.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 80
+ },
+ {
+  "file": "fb-data-13.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-10.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 666
+ },
+ {
+  "file": "fb-data-14.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-11.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 82
+ },
+ {
+  "file": "fb-data-15.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-12.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 85383
+ },
+ {
+  "file": "fb-data-16.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-13.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 83
+ },
+ {
+  "file": "fb-data-17.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-14.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 125
+ },
+ {
+  "file": "fb-data-18.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-15.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 26101
+ },
+ {
+  "file": "fb-data-19.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-16.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 7446
+ },
+ {
+  "file": "fb-data-20.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-17.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 111
+ },
+ {
+  "file": "fb-data-21.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-18.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 105
+ },
+ {
+  "file": "fb-data-22.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-19.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 3144
+ },
+ {
+  "file": "fb-data-23.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-20.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 80
+ },
+ {
+  "file": "fb-data-24.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-21.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 9015
+ },
+ {
+  "file": "fb-data-25.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-22.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 19304
+ },
+ {
+  "file": "fb-data-26.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-23.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 6279
+ },
+ {
+  "file": "fb-data-27.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-24.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 83
+ },
+ {
+  "file": "fb-data-28.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-25.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 122
+ },
+ {
+  "file": "fb-data-29.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-26.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 2054
+ },
+ {
+  "file": "fb-data-30.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-27.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 8737
+ },
+ {
+  "file": "fb-data-31.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-28.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 20776
+ },
+ {
+  "file": "fb-data-32.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-29.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 95
+ },
+ {
+  "file": "fb-data-33.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-30.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 87
+ },
+ {
+  "file": "fb-inline-31.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 209
+ },
+ {
+  "file": "fb-inline-32.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 411
+ },
+ {
+  "file": "fb-inline-33.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 86
+ },
+ {
+  "file": "fb-inline-34.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 82
+ },
+ {
+  "file": "fb-inline-35.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 80
+ },
+ {
+  "file": "fb-data-34.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-36.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 93
+ },
+ {
+  "file": "fb-data-35.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-37.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 82
+ },
+ {
+  "file": "fb-data-36.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-38.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 1778
+ },
+ {
+  "file": "fb-data-37.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-39.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 5810
+ },
+ {
+  "file": "fb-data-38.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-40.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 5856
+ },
+ {
+  "file": "fb-data-39.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-41.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 85
+ },
+ {
+  "file": "fb-data-40.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-42.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 8045
+ },
+ {
+  "file": "fb-data-41.js",
+  "kind": "data:application/x-javascript",
+  "src": "data:application/x-javascript",
+  "bytes": 1509
+ },
+ {
+  "file": "fb-inline-43.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 7261
+ },
+ {
+  "file": "fb-data-42.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-44.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 69
+ },
+ {
+  "file": "fb-data-43.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-45.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 4784
+ },
+ {
+  "file": "fb-data-44.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-46.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 999
+ },
+ {
+  "file": "fb-data-45.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-47.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 226
+ },
+ {
+  "file": "fb-data-46.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "fb-inline-48.js",
+  "kind": "inline type=application/json",
+  "src": "inline type=application/json",
+  "bytes": 398
+ },
+ {
+  "file": "fb-data-47.js",
+  "kind": "data:text/javascript",
+  "src": "data:text/javascript",
+  "bytes": 77
+ },
+ {
+  "file": "ap-inline-00.js",
+  "kind": "inline type=application/json",
+  "src": "apple index",
+  "bytes": 35841
+ },
+ {
+  "file": "ap-inline-01.js",
+  "kind": "inline type=None",
+  "src": "apple index",
+  "bytes": 4384
+ },
+ {
+  "file": "ap-inline-02.js",
+  "kind": "inline type=application/ld+json",
+  "src": "apple index",
+  "bytes": 1171
+ },
+ {
+  "file": "ap-inline-03.js",
+  "kind": "inline type=application/ld+json",
+  "src": "apple index",
+  "bytes": 352
+ },
+ {
+  "file": "ap-inline-04.js",
+  "kind": "inline type=application/ld+json",
+  "src": "apple index",
+  "bytes": 160
+ },
+ {
+  "file": "ap-ext-ac-globalfooter.built.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/ac/globalfooter/8/en_US/scripts/ac-globalfooter.built.js",
+  "bytes": 9931
+ },
+ {
+  "file": "ap-ext-localeswitcher.built.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/ac/localeswitcher/4/en_US/scripts/localeswitcher.built.js",
+  "bytes": 191419
+ },
+ {
+  "file": "ap-ext-globalheader.umd.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/api-www/global-elements/global-header/v1/assets/globalheader.umd.js",
+  "bytes": 166301
+ },
+ {
+  "file": "ap-ext-endless-entertainment-gallery.built.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/autopush/us/fam-gallery/scripts/endless-entertainment-gallery.built.js",
+  "bytes": 157299
+ },
+ {
+  "file": "ap-ext-ac-analytics.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/metrics/ac-analytics/2.30.0/scripts/ac-analytics.js",
+  "bytes": 465885
+ },
+ {
+  "file": "ap-ext-auto-init.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/metrics/ac-analytics/2.30.0/scripts/auto-init.js",
+  "bytes": 111
+ },
+ {
+  "file": "ap-ext-auto-relay.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/metrics/data-relay/1.2.0/scripts/auto-relay.js",
+  "bytes": 197
+ },
+ {
+  "file": "ap-ext-data-relay.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/metrics/data-relay/1.2.0/scripts/data-relay.js",
+  "bytes": 17176
+ },
+ {
+  "file": "ap-ext-head.built.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/v/homepage/a/scripts/head.built.js",
+  "bytes": 6740
+ },
+ {
+  "file": "ap-ext-holiday2026.built.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/v/homepage/a/scripts/holiday2026.built.js",
+  "bytes": 1712
+ },
+ {
+  "file": "ap-ext-homepage.built.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/v/homepage/a/scripts/homepage.built.js",
+  "bytes": 2280
+ },
+ {
+  "file": "ap-ext-inline-media.built.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/v/homepage/a/scripts/inline-media.built.js",
+  "bytes": 7518
+ },
+ {
+  "file": "ap-ext-main.built.js",
+  "kind": "external .js",
+  "src": "/home/hatch/workspace/pluto-archives/round0/mirror/apple/www.apple.com/v/homepage/a/scripts/main.built.js",
+  "bytes": 90784
+ },
+ {
+  "file": "yh-inline-00.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 2325
+ },
+ {
+  "file": "yh-inline-01.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 3293
+ },
+ {
+  "file": "yh-inline-02.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 6082
+ },
+ {
+  "file": "yh-inline-03.js",
+  "kind": "inline type=application/json",
+  "src": "yahoo index",
+  "bytes": 4001
+ },
+ {
+  "file": "yh-inline-04.js",
+  "kind": "inline type=application/json",
+  "src": "yahoo index",
+  "bytes": 722
+ },
+ {
+  "file": "yh-inline-05.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 61550
+ },
+ {
+  "file": "yh-inline-06.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 5878
+ },
+ {
+  "file": "yh-inline-07.js",
+  "kind": "inline type=application/ld+json",
+  "src": "yahoo index",
+  "bytes": 1290
+ },
+ {
+  "file": "yh-inline-08.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 91
+ },
+ {
+  "file": "yh-inline-09.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 57
+ },
+ {
+  "file": "yh-inline-10.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 845
+ },
+ {
+  "file": "yh-inline-11.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 16
+ },
+ {
+  "file": "yh-inline-12.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 16
+ },
+ {
+  "file": "yh-inline-13.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 16
+ },
+ {
+  "file": "yh-inline-14.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 16
+ },
+ {
+  "file": "yh-inline-15.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 43
+ },
+ {
+  "file": "yh-inline-16.js",
+  "kind": "inline type=None",
+  "src": "yahoo index",
+  "bytes": 621775
+ }
+]
