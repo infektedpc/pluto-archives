@@ -1,0 +1,22 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=ISO-8859-1
+Content-Security-Policy: object-src 'none';base-uri 'self';script-src 'nonce-rUOPrNNVwK1pYdgIyGe-yA' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/xsrp
+Accept-CH: Sec-CH-Prefers-Color-Scheme
+X-Content-Type-Options: nosniff
+P3P: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+Date: Tue, 01 Dec 2026 06:00:05 GMT
+Server: gws
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+Expires: Tue, 01 Dec 2026 06:00:05 GMT
+Cache-Control: private
+Set-Cookie: __Secure-STRP=ABNhA6jjwcQz7nCeo15JI7hesN3sjUgUNcEVRquuQMBhu7UGpkJSXhgYLYr8DYIecmvqrJ7QM_kYpAFhhA8NjF_gl5dEDA0FxKPI; expires=Tue, 01-Dec-2026 06:05:05 GMT; path=/; domain=.google.com; Secure; SameSite=strict
+Set-Cookie: AEC=Aaa9EJoBm9yPsxH7oNj3DG7EwrUgTtsdhR0zGZbfski1zw4Mz_8pZ0QfUzQ; expires=Sun, 30-May-2027 06:00:05 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax
+Set-Cookie: NID=CvcBCAESqQEBM9Agl_wve47kbHvi9M32l3vLjg720xLchfltg35TltNsF1OZ9apm5hnluC5ceuMDSXuGbsuuj-nFRaA_07_9gxhtNR8Qh_bRAU39kot-TJl0zJPyNrXeL2LwWOm36DGh5KUW5z4CM0HvP_pKSClQERXJQxD08wgyPxlMdTqSSx9KlKVWnyuTgCYBHyANRO5bRG1T4IORHVLo_NFrJaSXjxRWT_046W31KAEyRQFwSkLPYTHW5hdmM60CH7yrb520LgOwjptFQDStPvXm1_CHirmM9PSG5qdG03vw5dYrHWOmC66jSVVzzIvmvGhWsEWxCQ; expires=Wed, 02-Jun-2027 06:00:05 GMT; path=/; domain=.google.com; HttpOnly
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+Accept-Ranges: none
+Vary: Accept-Encoding
+Transfer-Encoding: chunked
+

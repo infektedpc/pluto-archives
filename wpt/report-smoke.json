@@ -1,0 +1,57 @@
+{
+  "run_info": {
+    "bits": 64,
+    "browser_version": "0.1.0",
+    "os": "linux",
+    "os_version": "Ubuntu 24.04.5 LTS",
+    "product": "pluto",
+    "record": "126",
+    "subset": "/home/hatch/workspace/pluto-archives/wpt/subset-record126.txt (5 files)",
+    "wpt_revision": "e5ba6238c"
+  },
+  "time_start": 1796633558872,
+  "time_end": 1796633625499,
+  "results": [
+    {
+      "test": "/css/CSS2/abspos/abspos-in-block-in-inline-in-relpos-inline-002.html",
+      "subsuite": "",
+      "status": "CRASH",
+      "message": "renderer worker died or stopped answering",
+      "subtests": [],
+      "duration": 0
+    },
+    {
+      "test": "/css/CSS2/abspos/abspos-in-block-in-inline-in-relpos-inline.html",
+      "subsuite": "",
+      "status": "CRASH",
+      "message": "renderer worker died or stopped answering",
+      "subtests": [],
+      "duration": 0
+    },
+    {
+      "test": "/css/CSS2/abspos/adjacent-to-relpos-inline-in-inline-that-had-block.html",
+      "subsuite": "",
+      "status": "TIMEOUT",
+      "message": "collector did not fire within 20s",
+      "subtests": [],
+      "duration": 20069
+    },
+    {
+      "test": "/css/CSS2/abspos/adjacent-to-relpos-inline-that-had-block.html",
+      "subsuite": "",
+      "status": "TIMEOUT",
+      "message": "collector did not fire within 20s",
+      "subtests": [],
+      "duration": 20039
+    },
+    {
+      "test": "/css/CSS2/borders/discrete-no-interpolation.html",
+      "subsuite": "",
+      "status": "TIMEOUT",
+      "message": "collector did not fire within 20s",
+      "subtests": [],
+      "duration": 20062
+    }
+  ],
+  "subsuites": {}
+}
