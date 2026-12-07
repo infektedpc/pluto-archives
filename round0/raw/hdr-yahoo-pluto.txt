@@ -1,0 +1,20 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 200 OK
+Date: Mon, 30 Nov 2026 05:53:10 GMT
+Content-Type: text/html; charset=utf-8
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000
+Server: ATS
+Vary: Accept-Encoding
+document-policy: js-profiling
+x-aws-region: unknown
+x-deployment-id: sha-2a59c6a
+Link: </_nca/_next/static/media/7553561d3efb1daf-s.p.woff2?dpl=sha-2a59c6a>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_nca/_next/static/css/8de1d9129ddbb624.css?dpl=sha-2a59c6a>; rel=preload; as="style", </_nca/_next/static/css/c28189b1906ac9b1.css?dpl=sha-2a59c6a>; rel=preload; as="style", </_nca/_next/static/css/467252a5a16c85e0.css?dpl=sha-2a59c6a>; rel=preload; as="style", </_nca/_next/static/css/35ed6979caf5cba9.css?dpl=sha-2a59c6a>; rel=preload; as="style", </_nca/_next/static/css/e388c648ba6d95b1.css?dpl=sha-2a59c6a>; rel=preload; as="style"
+Server-Timing: app;dur=0072
+Cache-Control: max-age=0, private
+Expires: -1
+Referrer-Policy: no-referrer-when-downgrade
+Content-Security-Policy: frame-ancestors 'self' https://*.builtbygirls.com https://*.rivals.com https://*.engadget.com https://*.intheknow.com https://*.autoblog.com https://*.yahoo.com https://*.aol.com https://*.huffingtonpost.com https://*.oath.com https://*.search.yahoo.com https://*.pnr.ouryahoo.com https://pnr.ouryahoo.com https://*.search.aol.com https://*.search.huffpost.com https://*.onesearch.com https://*.verizonmedia.com https://*.publishing.oath.com https://cdn.taboola.com https://ads.taboola.com chrome-extension://jdanfkhnfpagoijgfmklhgakdicpnfil; sandbox allow-forms allow-same-origin allow-scripts allow-popups allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation; report-uri https://csp.yahoo.com/beacon/csp?src=ats&site=news&region=US&lang=en-US&device=desktop&yrid=6o9nr8tivmg0j&partner=;
+Transfer-Encoding: chunked
+

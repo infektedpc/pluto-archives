@@ -1,0 +1,27 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 400 Bad Request
+Pragma: no-cache
+Cache-Control: private, no-cache, no-store, must-revalidate
+Expires: Sat, 01 Jan 2000 00:00:00 GMT
+content-security-policy: default-src blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net *.facebook.net *.whatsapp.com *.whatsapp.net;script-src *.facebook.com *.fbcdn.net *.facebook.net 127.0.0.1:* 'nonce-8HmpU7R6' blob: 'self' connect.facebook.net 'wasm-unsafe-eval' https://accounts.google.com https://*.google-analytics.com *.google.com;style-src *.fbcdn.net data: *.facebook.com 'unsafe-inline' https://accounts.google.com https://fonts.googleapis.com;connect-src *.facebook.com facebook.com *.fbcdn.net *.facebook.net wss://*.facebook.com:* wss://*.whatsapp.com:* wss://*.fbcdn.net attachment.fbsbx.com ws://localhost:* blob: *.cdninstagram.com 'self' http://localhost:3103 wss://gateway.facebook.com wss://edge-chat.facebook.com wss://snaptu-d.facebook.com wss://kaios-d.facebook.com/ v.whatsapp.net *.fbsbx.com *.fb.com *.instagram.com *.ipification.com https://accounts.google.com https://*.google-analytics.com;font-src data: *.facebook.com *.fbcdn.net *.fbsbx.com https://fonts.gstatic.com;img-src *.fbcdn.net *.facebook.com data: https://*.fbsbx.com facebook.com *.cdninstagram.com fbsbx.com fbcdn.net connect.facebook.net blob: android-webview-video-poster: *.whatsapp.net *.fb.com *.oculuscdn.com *.tenor.co *.tenor.com *.giphy.com https://trustly.one/ https://*.trustly.one/ https://paywithmybank.com/ https://*.paywithmybank.com/ https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.google-analytics.com;media-src *.cdninstagram.com blob: *.fbcdn.net *.fbsbx.com www.facebook.com *.facebook.com data: *.tenor.co *.tenor.com https://*.giphy.com;child-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;frame-src *.facebook.com *.fbsbx.com fbsbx.com data: www.instagram.com *.fbcdn.net accounts.meta.com *.accounts.meta.com *.fbthirdpartypixel.com *.ipification.com https://trustly.one/ https://*.trustly.one/ https://paywithmybank.com/ https://*.paywithmybank.com/ https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://td.doubleclick.net *.google.com *.doubleclick.net;manifest-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;object-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;worker-src blob: *.facebook.com data:;block-all-mixed-content;upgrade-insecure-requests;
+document-policy: include-js-call-stacks-in-crash-reports
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+reporting-endpoints: coop_report="https://www.facebook.com/browser_reporting/coop/?minimize=0", default="https://www.facebook.com/ajax/browser_error_reports/?device_level=unknown&brsid=7713838560315140191&cpp=C3&cv=1056540418&st=1796017997616"
+report-to: {"max_age":2592000,"endpoints":[{"url":"https:\/\/www.facebook.com\/browser_reporting\/coop\/?minimize=0"}],"group":"coop_report","include_subdomains":true}, {"max_age":259200,"endpoints":[{"url":"https:\/\/www.facebook.com\/ajax\/browser_error_reports\/?device_level=unknown&brsid=7713838560315140191&cpp=C3&cv=1056540418&st=1796017997616"}]}
+cross-origin-opener-policy: same-origin-allow-popups
+Vary: Sec-Fetch-Site, Sec-Fetch-Mode
+Vary: Accept-Encoding
+origin-agent-cluster: ?1
+Strict-Transport-Security: max-age=15552000; preload
+Content-Type: text/html; charset="utf-8"
+X-FB-Debug: FUArVDUSJ/mtJSS8YRgbQI5fKGO5YrZZhKieVgaBMWMX+xIElSfbrwBDH8/g1MwICrVGnvnTjyd6T/gBnPpMfA==
+Date: Mon, 30 Nov 2026 05:53:17 GMT
+Server-Timing: slb_crtt;dur=58,slb_srtt;dur=-1,slb_req_start;dur=1796017997555290,slb_srv_hdr_rcvd;dur=89166,slb_cli_body_rcvd_first;dur=-1,slb_cli_body_rcvd_last;dur=-1,slb_conn_lat;dur=0,slb_ssl;dur=24,slb_rule_lat;dur=0
+Proxy-Status: http_request_error; e_proxy="AcRTnoTwCQGwYvyHfDnR5nczRmm4iIgHJrgaubUHrzly94e7wg7LzKTeeUeqEogaCCpO4OrOzhMJIdoRVzA"; e_fb_twtaskhandle="AcQJVFwBq3HuAc_WdmBQq-eysVRutS3Ny8m8ddWZimuK_zD8XtKGn64kckzXLQPiatv5eMY_sa8g6bYOrQtNIOtdcszPhBvfFSdTFYa_gWFz"; e_upip="AcThTF4jvYA5967cE0mWSAn8ygpk0ptjx8S3B3mpmt1qfeZ4CjeYn05YzWBEXWnNHzkcpjEN_leoJ8mozH_j0XixhGY7lWRRCJwNu_F5tQ"; e_fb_zone="AcQHTKOYh5iqdzN0jfvN4hMnwP1dNnil6yABZ48ngTzb7CT8USEnGxxrSpJtYEBi"; e_clientaddr="AcSbhmf8GzcB-2ynyUp5IFMbu733FIgkerZfGu8p0n6sJp75P7aAUg9Y0qm3c2ht4TtnVocuuXVSP4bWLODofTN1gSvQZkoNnqWldBbryYwg5Yu6RtfLeg"; e_fb_vipaddr="AcTKyuSykwAo41YfW8nPyOOOHj78NixHhQVaqUsNECh5muvT8jVFveZAn1X6NahvNhSjAA7ADR-j228InydVAP7MzcNNFI8mI_NxTQpm", http_request_error; e_proxy="AcSTUKW-sXCU4VvwqIckur-fnp27wBAtVLULODo9nrVtBttmu80hZTDeLQrZdiSUKtr-Kx-F4kBtzyo"; e_fb_twtaskhandle="AcTSL-GuXCYvVp9gTo5xGSZSH6BdnK65jnN9-DRLbpf5eA9OnD2CuozhdNvhwsvruYE9v9rOdYLtONUXgEEOdThplQxyyrKAg59W"; e_upip="AcTijeOqMmiNKblWj8iWtDKdZTzd7iInCgiyVwFKTUUTo_DcmpjKFHXREvvEYQLxF0KYGbl8BSQ-S65rckKAIEPVgyoMRhER6j8wayYh"; e_fb_zone="AcSP5NwhQDgre1CErNoY-6XaTrdou98HhKFPOeLzEVd5exFaIACnDvitVW2s1w"; e_clientaddr="AcSlYYWQmpa-3K2Tw7udblAbuStKdDPeKbnrdXZIZuFBisQrLKv0-B7NYA4lCVpB5ZIsUvyJ_Y0WsNKrwBhv6eMLm3opoTRYkssqcA"; e_fb_vipaddr="AcQSNym0znyzH2OHjR31yOibVBiDRiziIQaCOthT60JVoQmByz2W2aXAKEBr_YrTB-xQxM1eugqCNoJkayqJ-qetV3rjGytmaESw"
+X-FB-Connection-Quality: GOOD; q=0.7, rtt=58, rtx=0, c=10, mss=1208, tbw=403, tp=-1, tpl=-1, uplat=89, ullat=0
+Alt-Svc: h3=":443"; ma=86400
+Transfer-Encoding: chunked
+
